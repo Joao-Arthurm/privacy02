@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy | Checkout Geovanna Santos</title>
+    <meta name="description" content="Privacy é a plataforma de conteúdo exclusivo do Brasil. Assine o perfil de Geovanna Santos e tenha acesso a conteúdo exclusivo.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500'%3E%3Cpath fill='%23f9822a' d='M250,0 C388,0 500,112 500,250 C500,388 388,500 250,500 C207,500 167,489 133,470 L25,500 L55,392 C36,358 25,318 25,275 L25,125 C25,56 81,0 150,0 L250,0 Z'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- QRCode.js for PIX QR generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <div class="navbar-spacer"></div>
+            <div class="navbar-logo">
+                <span class="logo-text">privacy</span><span class="logo-dot">.</span>
+            </div>
+            <div class="navbar-actions">
+                <button class="globe-btn" id="globe-btn" aria-label="Selecionar idioma">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="2" y1="12" x2="22" y2="12"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="profile-container" id="profile-container">
+            <!-- Profile Card -->
+            <div class="profile-card" id="profile-card">
+                <!-- Banner -->
+                <div class="banner" id="banner">
+                    <img src="assets/banner.png" alt="Banner" class="banner-img" id="banner-img">
+                </div>
+
+                <!-- Profile Header -->
+                <div class="profile-header" id="profile-header">
+                    <div class="avatar-wrapper">
+                        <img src="assets/avatar.png" alt="Avatar" class="avatar-img" id="avatar-img">
+                    </div>
+                    
+                    <!-- Stats Row -->
+                    <div class="stats-row" id="stats-row">
+                        <div class="stat-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                            <span id="stat-photos">534</span>
+                        </div>
+                        <div class="stat-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20"/><path d="M17 2v20"/><path d="M2 12h20"/><path d="M2 7h5"/><path d="M2 17h5"/><path d="M17 17h5"/><path d="M17 7h5"/></svg>
+                            <span id="stat-videos">85</span>
+                        </div>
+                        <div class="stat-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            <span id="stat-locked">30</span>
+                        </div>
+                        <div class="stat-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            <span id="stat-likes">2.4K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Info -->
+                <div class="profile-info" id="profile-info">
+                    <div class="profile-name-row">
+                        <h1 class="profile-name" id="profile-name">Geovanna Santos</h1>
+                        <span class="verified-badge" title="Verificado">
+                            <svg class="svg-inline--fa fa-badge-check" viewBox="0 0 512 512" width="18" height="18" style="margin-left: 2px;">
+                                <path fill="#F4943E" d="M190.6 71.4C203 47.9 227.7 32 256 32s53 15.9 65.4 39.4c3.6 6.8 11.5 10.1 18.8 7.8c25.4-7.8 54.1-1.6 74.1 18.4s26.2 48.7 18.4 74.1c-2.3 7.3 1 15.2 7.8 18.8C464.1 203 480 227.7 480 256s-15.9 53-39.4 65.4c-6.8 3.6-10.1 11.5-7.8 18.8c7.8 25.4 1.6 54.1-18.4 74.1s-48.7 26.2-74.1 18.4c-7.3-2.3-15.2 1-18.8 7.8C309 464.1 284.3 480 256 480s-53-15.9-65.4-39.4c-3.6-6.8-11.5-10.1-18.8-7.8c-25.4 7.8-54.1 1.6-74.1-18.4s-26.2-48.7-18.4-74.1c2.3-7.3-1-15.2-7.8-18.8C47.9 309 32 284.3 32 256s15.9-53 39.4-65.4c6.8-3.6 10.1-11.5 7.8-18.8c-7.8-25.4-1.6-54.1 18.4-74.1s48.7-26.2 74.1-18.4c7.3 2.3 15.2-1 18.8-7.8zM256 0c-36.1 0-68 18.1-87.1 45.6c-33-6-68.3 3.8-93.9 29.4s-35.3 60.9-29.4 93.9C18.1 188 0 219.9 0 256s18.1 68 45.6 87.1c-6 33 3.8 68.3 29.4 93.9s60.9 35.3 93.9 29.4C188 493.9 219.9 512 256 512s68-18.1 87.1-45.6c33 6 68.3-3.8 93.9-29.4s35.3-60.9 29.4-93.9C493.9 324 512 292.1 512 256s-18.1-68-45.6-87.1c6-33-3.8-68.3-29.4-93.9s-60.9-35.3-93.9-29.4C324 18.1 292.1 0 256 0zM363.3 203.3c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L224 297.4l-52.7-52.7c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6l64 64c6.2 6.2 16.4 6.2 22.6 0l128-128z"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <p class="profile-username" id="profile-username">@Gee_santos</p>
+                    <div class="profile-bio" id="profile-bio">
+                        <p class="bio-text" id="bio-text"></p>
+                    </div>
+                    <a href="#" class="read-more" id="read-more">Ler mais</a>
+
+                    <!-- Social Icons -->
+                    <div class="social-icons" id="social-icons">
+                        <a href="#" class="social-icon" id="link-instagram" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <circle cx="12" cy="12" r="5"/>
+                                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" id="link-twitter" aria-label="X (Twitter)">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" id="link-tiktok" aria-label="TikTok">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.88A2.89 2.89 0 0 1 9.49 12.4a2.73 2.73 0 0 1 .69.09V9a6.27 6.27 0 0 0-.69-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.89a8.17 8.17 0 0 0 3.76.92V6.69z"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Subscriptions -->
+                    <div class="subscriptions-section" id="subscriptions-section">
+                        <h2 class="subscriptions-title">Assinaturas</h2>
+                        <button class="sub-btn sub-btn-main" id="sub-1" data-plan="0">
+                            <span class="sub-period">1 mês</span>
+                            <span class="sub-price">R$ 50,00</span>
+                        </button>
+
+                        <!-- Promotions -->
+                        <div class="promotions-section" id="promotions-section">
+                            <div class="promotions-header" id="promotions-header">
+                                <span class="promotions-title">Promoções</span>
+                                <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="18 15 12 9 6 15"/>
+                                </svg>
+                            </div>
+                            <div class="promotions-list" id="promotions-list">
+                                <button class="sub-btn sub-btn-promo" id="sub-2" data-plan="1">
+                                    <span class="sub-period">3 meses <span class="sub-discount">(5% off )</span></span>
+                                    <span class="sub-price">R$ 142,50</span>
+                                </button>
+                                <button class="sub-btn sub-btn-promo" id="sub-3" data-plan="2">
+                                    <span class="sub-period">6 meses <span class="sub-discount">(10% off )</span></span>
+                                    <span class="sub-price">R$ 270,00</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Tabs -->
+            <div class="content-tabs" id="content-tabs">
+                <button class="tab-btn tab-active" id="tab-posts" data-tab="posts">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="5" y="2" width="14" height="20" rx="2"/>
+                        <line x1="9" y1="6" x2="15" y2="6"/>
+                        <line x1="9" y1="10" x2="15" y2="10"/>
+                        <line x1="9" y1="14" x2="12" y2="14"/>
+                    </svg>
+                    <span id="tab-posts-label">270 Postagens</span>
+                </button>
+                <button class="tab-btn" id="tab-media" data-tab="media">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18"/>
+                        <path d="M7 2v20"/>
+                        <path d="M17 2v20"/>
+                        <path d="M2 12h20"/>
+                        <path d="M2 7h5"/>
+                        <path d="M2 17h5"/>
+                        <path d="M17 17h5"/>
+                        <path d="M17 7h5"/>
+                    </svg>
+                    <span id="tab-media-label">619 Mídias</span>
+                </button>
+            </div>
+
+            <!-- Posts Tab Content -->
+            <div class="tab-content" id="posts-content">
+                <!-- Post 1 -->
+                <div class="post-card" id="post-1">
+                    <div class="post-header">
+                        <img src="assets/avatar.png" alt="Avatar" class="post-avatar post-avatar-dynamic">
+                        <div class="post-author-info">
+                            <div class="post-author-name">
+                                <span class="post-name-text">Geovanna Santos</span>
+                                <svg class="svg-inline--fa fa-badge-check" viewBox="0 0 512 512" width="14" height="14" style="margin-left:2px;">
+                                    <path fill="#F4943E" d="M190.6 71.4C203 47.9 227.7 32 256 32s53 15.9 65.4 39.4c3.6 6.8 11.5 10.1 18.8 7.8c25.4-7.8 54.1-1.6 74.1 18.4s26.2 48.7 18.4 74.1c-2.3 7.3 1 15.2 7.8 18.8C464.1 203 480 227.7 480 256s-15.9 53-39.4 65.4c-6.8 3.6-10.1 11.5-7.8 18.8c7.8 25.4 1.6 54.1-18.4 74.1s-48.7 26.2-74.1 18.4c-7.3-2.3-15.2 1-18.8 7.8C309 464.1 284.3 480 256 480s-53-15.9-65.4-39.4c-3.6-6.8-11.5-10.1-18.8-7.8c-25.4 7.8-54.1 1.6-74.1-18.4s-26.2-48.7-18.4-74.1c2.3-7.3-1-15.2-7.8-18.8C47.9 309 32 284.3 32 256s15.9-53 39.4-65.4c6.8-3.6 10.1-11.5 7.8-18.8c-7.8-25.4-1.6-54.1 18.4-74.1s48.7-26.2 74.1-18.4c7.3 2.3 15.2-1 18.8-7.8zM256 0c-36.1 0-68 18.1-87.1 45.6c-33-6-68.3 3.8-93.9 29.4s-35.3 60.9-29.4 93.9C18.1 188 0 219.9 0 256s18.1 68 45.6 87.1c-6 33 3.8 68.3 29.4 93.9s60.9 35.3 93.9 29.4C188 493.9 219.9 512 256 512s68-18.1 87.1-45.6c33 6 68.3-3.8 93.9-29.4s35.3-60.9 29.4-93.9C493.9 324 512 292.1 512 256s-18.1-68-45.6-87.1c6-33-3.8-68.3-29.4-93.9s-60.9-35.3-93.9-29.4C324 18.1 292.1 0 256 0zM363.3 203.3c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L224 297.4l-52.7-52.7c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6l64 64c6.2 6.2 16.4 6.2 22.6 0l128-128z"/>
+                                </svg>
+                            </div>
+                            <span class="post-author-username post-username-text">@Gee_santos</span>
+                        </div>
+                        <button class="post-menu-btn" aria-label="Menu">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#666">
+                                <circle cx="12" cy="5" r="1.5"/>
+                                <circle cx="12" cy="12" r="1.5"/>
+                                <circle cx="12" cy="19" r="1.5"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="post-locked-content">
+                        <div class="locked-pattern">
+                            <div class="locked-circle lc-1"></div>
+                            <div class="locked-circle lc-2"></div>
+                            <div class="locked-circle lc-3"></div>
+                        </div>
+                        <div class="lock-overlay">
+                            <svg class="lock-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="4" y="11" width="16" height="11" rx="2.5"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                                <rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/>
+                            </svg>
+                        </div>
+                        <div class="locked-stats">
+                            <div class="locked-stat">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                                <span id="locked-photos-1">534</span>
+                            </div>
+                            <div class="locked-stat">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20"/><path d="M17 2v20"/><path d="M2 12h20"/><path d="M2 7h5"/><path d="M2 17h5"/><path d="M17 17h5"/><path d="M17 7h5"/></svg>
+                                <span id="locked-videos-1">85</span>
+                            </div>
+                            <div class="locked-stat">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                <span id="locked-likes-1">2.4K</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="post-actions-left">
+                            <button class="action-btn" aria-label="Curtir">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                            </button>
+                            <button class="action-btn" aria-label="Comentar">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </button>
+                            <button class="action-btn" aria-label="Gorjeta">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" stroke="none">$</text></svg>
+                            </button>
+                        </div>
+                        <button class="action-btn action-btn-save" aria-label="Salvar">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Post 2 (duplicate) -->
+                <div class="post-card" id="post-2">
+                    <div class="post-header">
+                        <img src="assets/avatar.png" alt="Avatar" class="post-avatar post-avatar-dynamic">
+                        <div class="post-author-info">
+                            <div class="post-author-name">
+                                <span class="post-name-text">Geovanna Santos</span>
+                                <svg class="svg-inline--fa fa-badge-check" viewBox="0 0 512 512" width="14" height="14" style="margin-left:2px;"><path fill="#F4943E" d="M190.6 71.4C203 47.9 227.7 32 256 32s53 15.9 65.4 39.4c3.6 6.8 11.5 10.1 18.8 7.8c25.4-7.8 54.1-1.6 74.1 18.4s26.2 48.7 18.4 74.1c-2.3 7.3 1 15.2 7.8 18.8C464.1 203 480 227.7 480 256s-15.9 53-39.4 65.4c-6.8 3.6-10.1 11.5-7.8 18.8c7.8 25.4 1.6 54.1-18.4 74.1s-48.7 26.2-74.1 18.4c-7.3-2.3-15.2 1-18.8 7.8C309 464.1 284.3 480 256 480s-53-15.9-65.4-39.4c-3.6-6.8-11.5-10.1-18.8-7.8c-25.4 7.8-54.1 1.6-74.1-18.4s-26.2-48.7-18.4-74.1c2.3-7.3-1-15.2-7.8-18.8C47.9 309 32 284.3 32 256s15.9-53 39.4-65.4c6.8-3.6 10.1-11.5 7.8-18.8c-7.8-25.4-1.6-54.1 18.4-74.1s48.7-26.2 74.1-18.4c7.3 2.3 15.2-1 18.8-7.8zM256 0c-36.1 0-68 18.1-87.1 45.6c-33-6-68.3 3.8-93.9 29.4s-35.3 60.9-29.4 93.9C18.1 188 0 219.9 0 256s18.1 68 45.6 87.1c-6 33 3.8 68.3 29.4 93.9s60.9 35.3 93.9 29.4C188 493.9 219.9 512 256 512s68-18.1 87.1-45.6c33 6 68.3-3.8 93.9-29.4s35.3-60.9 29.4-93.9C493.9 324 512 292.1 512 256s-18.1-68-45.6-87.1c6-33-3.8-68.3-29.4-93.9s-60.9-35.3-93.9-29.4C324 18.1 292.1 0 256 0zM363.3 203.3c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0L224 297.4l-52.7-52.7c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6l64 64c6.2 6.2 16.4 6.2 22.6 0l128-128z"/></svg>
+                            </div>
+                            <span class="post-author-username post-username-text">@Gee_santos</span>
+                        </div>
+                        <button class="post-menu-btn" aria-label="Menu">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#666"><circle cx="12" cy="5" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="19" r="1.5"/></svg>
+                        </button>
+                    </div>
+                    <div class="post-locked-content">
+                        <div class="locked-pattern">
+                            <div class="locked-circle lc-1"></div>
+                            <div class="locked-circle lc-2"></div>
+                            <div class="locked-circle lc-3"></div>
+                        </div>
+                        <div class="lock-overlay">
+                            <svg class="lock-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg>
+                        </div>
+                        <div class="locked-stats">
+                            <div class="locked-stat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>534</span></div>
+                            <div class="locked-stat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20"/><path d="M17 2v20"/><path d="M2 12h20"/><path d="M2 7h5"/><path d="M2 17h5"/><path d="M17 17h5"/><path d="M17 7h5"/></svg><span>85</span></div>
+                            <div class="locked-stat"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span>2.4K</span></div>
+                        </div>
+                    </div>
+                    <div class="post-actions">
+                        <div class="post-actions-left">
+                            <button class="action-btn" aria-label="Curtir"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+                            <button class="action-btn" aria-label="Comentar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button>
+                            <button class="action-btn" aria-label="Gorjeta"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="12" font-weight="bold" stroke="none">$</text></svg></button>
+                        </div>
+                        <button class="action-btn action-btn-save" aria-label="Salvar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Media Tab Content -->
+            <div class="tab-content" id="media-content" style="display:none">
+                <!-- Media Sub-filters -->
+                <div class="media-filters-card">
+                    <div class="media-filters" id="media-filters">
+                        <button class="filter-btn filter-active" data-filter="todos">Todos</button>
+                        <button class="filter-btn" data-filter="fotos">Fotos</button>
+                        <button class="filter-btn" data-filter="videos">Vídeos</button>
+                        <button class="filter-btn" data-filter="pagos">Pagos</button>
+                    </div>
+                </div>
+
+                <!-- Media Grid -->
+                <div class="media-grid" id="media-grid">
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                    <div class="media-cell">
+                        <div class="locked-pattern"><div class="locked-circle lc-1"></div><div class="locked-circle lc-2"></div><div class="locked-circle lc-3"></div></div>
+                        <div class="lock-overlay"><svg class="lock-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8E99A4" stroke-width="1.5"><rect x="4" y="11" width="16" height="11" rx="2.5"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="11" y="15" width="2" height="3" rx="0.5" fill="#8E99A4" stroke="none"/></svg></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIX Payment Modal -->
+    <div class="modal-overlay" id="pix-modal" style="display:none">
+        <div class="pix-modal-card" id="pix-modal-card">
+            <button class="modal-close" id="pix-modal-close" aria-label="Fechar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            
+            <div class="pix-modal-header">
+                <div class="pix-icon-wrapper">
+                    <svg width="32" height="32" viewBox="0 0 512 512" fill="#32BCAD">
+                        <path d="M242.4 292.5C247.8 287.1 257.1 287.1 262.5 292.5L339.5 369.5C353.7 383.7 372.5 391.5 392.5 391.5H407.7L326.5 472.6C302.4 496.8 263.2 496.8 239.1 472.6L157.8 391.4H ## 170.5C191.5 391.4 211 383.2 225.4 368.8L242.4 292.5zM ## 262.5 219.5C257.1 224.9 247.8 224.9 242.4 219.5L165.4 142.5C151 128.1 131.5 119.9 110.5 119.9H98L179.2 38.7C203.3 14.6 242.5 14.6 266.6 38.7L348 120.1H335.3C314.3 120.1 294.8 128.3 280.4 142.7L262.5 219.5z"/>
+                    </svg>
+                </div>
+                <h3 class="pix-modal-title">Pagamento via PIX</h3>
+                <p class="pix-modal-plan" id="pix-plan-info">Plano 1 mês</p>
+            </div>
+
+            <div class="pix-amount" id="pix-amount">R$ 50,00</div>
+
+            <div class="pix-qr-wrapper" id="pix-qr-wrapper">
+                <!-- QR code will be rendered here -->
+            </div>
+
+            <div class="pix-code-section">
+                <label>PIX Copia e Cola</label>
+                <div class="pix-code-row">
+                    <input type="text" id="pix-code-input" readonly value="">
+                    <button class="pix-copy-btn" id="pix-copy-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        <span id="copy-label">Copiar</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="pix-status" id="pix-status">
+                <div class="pix-spinner"></div>
+                <span>Aguardando pagamento...</span>
+            </div>
+
+            <div class="pix-instructions">
+                <p>1. Abra o app do seu banco</p>
+                <p>2. Escolha pagar via PIX com QR Code ou Copia e Cola</p>
+                <p>3. Escaneie ou cole o código acima</p>
+                <p>4. Confirme o pagamento</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="pix.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
